@@ -1,1 +1,431 @@
-{"items":[],"itemsMax":0}
+{
+  "itemsMax": 6,
+  "items": [
+    {
+      "id": 1,
+      "contextId": 1,
+      "currentPublicationId": 1,
+      "dateLastActivity": "2026-11-22 11:30:00",
+      "dateSubmitted": "2026-11-12",
+      "lastModified": "2026-11-22 11:30:00",
+      "stageId": 5,
+      "status": 3,
+      "statusLabel": "Published",
+      "submissionProgress": 0,
+      "urlAuthorWorkflow": "/index.php/thefemind/authorDashboard/submission/1",
+      "urlEditorialWorkflow": "/index.php/thefemind/workflow/index/1/5",
+      "urlPublished": "/index.php/thefemind/article/view/1",
+      "urlWorkflow": "/index.php/thefemind/workflow/index/1/5",
+      "publications": [
+        {
+          "id": 1,
+          "authorsString": "Nira Amalia",
+          "authorsStringShort": "Amalia",
+          "fullTitle": {
+            "en_US": "Barriers for women in the workplace: A social psychological perspective"
+          },
+          "locale": "en_US",
+          "pages": "4\u201323",
+          "status": 3,
+          "urlPublished": "/index.php/thefemind/article/view/1"
+        }
+      ],
+      "stages": [
+        {
+          "id": 1,
+          "label": "Submission",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Review",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ],
+          "statusId": 9,
+          "status": "Reviews completed"
+        },
+        {
+          "id": 4,
+          "label": "Copyediting",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Production",
+          "isActiveStage": true,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        }
+      ],
+      "reviewAssignments": []
+    },
+    {
+      "id": 2,
+      "contextId": 1,
+      "currentPublicationId": 2,
+      "dateLastActivity": "2026-11-25 11:30:00",
+      "dateSubmitted": "2026-11-20",
+      "lastModified": "2026-11-25 11:30:00",
+      "stageId": 5,
+      "status": 3,
+      "statusLabel": "Published",
+      "submissionProgress": 0,
+      "urlAuthorWorkflow": "/index.php/thefemind/authorDashboard/submission/2",
+      "urlEditorialWorkflow": "/index.php/thefemind/workflow/index/2/5",
+      "urlPublished": "/index.php/thefemind/article/view/2",
+      "urlWorkflow": "/index.php/thefemind/workflow/index/2/5",
+      "publications": [
+        {
+          "id": 2,
+          "authorsString": "Isabella Grace",
+          "authorsStringShort": "Grace",
+          "fullTitle": {
+            "en_US": "Kekerasan terhadap Perempuan: Tantangan dan Solusi Psikologis"
+          },
+          "locale": "en_US",
+          "pages": "21\u201336",
+          "status": 3,
+          "urlPublished": "/index.php/thefemind/article/view/2"
+        }
+      ],
+      "stages": [
+        {
+          "id": 1,
+          "label": "Submission",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Review",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ],
+          "statusId": 9,
+          "status": "Reviews completed"
+        },
+        {
+          "id": 4,
+          "label": "Copyediting",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Production",
+          "isActiveStage": true,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        }
+      ],
+      "reviewAssignments": []
+    },
+    {
+      "id": 3,
+      "contextId": 1,
+      "currentPublicationId": 3,
+      "dateLastActivity": "2026-11-25 11:30:00",
+      "dateSubmitted": "2026-11-20",
+      "lastModified": "2026-11-25 11:30:00",
+      "stageId": 5,
+      "status": 3,
+      "statusLabel": "Published",
+      "submissionProgress": 0,
+      "urlAuthorWorkflow": "/index.php/thefemind/authorDashboard/submission/3",
+      "urlEditorialWorkflow": "/index.php/thefemind/workflow/index/3/5",
+      "urlPublished": "/index.php/thefemind/article/view/3",
+      "urlWorkflow": "/index.php/thefemind/workflow/index/3/5",
+      "publications": [
+        {
+          "id": 3,
+          "authorsString": "Jasmine Althea",
+          "authorsStringShort": "Althea",
+          "fullTitle": {
+            "en_US": "Keterkaitan Self-Acceptance dan Body Image pada Perempuan yang Telah Melahirkan"
+          },
+          "locale": "en_US",
+          "pages": "37\u201346",
+          "status": 3,
+          "urlPublished": "/index.php/thefemind/article/view/3"
+        }
+      ],
+      "stages": [
+        {
+          "id": 1,
+          "label": "Submission",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Review",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ],
+          "statusId": 9,
+          "status": "Reviews completed"
+        },
+        {
+          "id": 4,
+          "label": "Copyediting",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Production",
+          "isActiveStage": true,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        }
+      ],
+      "reviewAssignments": []
+    },
+    {
+      "id": 4,
+      "contextId": 1,
+      "currentPublicationId": 4,
+      "dateLastActivity": "2026-11-25 11:30:00",
+      "dateSubmitted": "2026-11-20",
+      "lastModified": "2026-11-25 11:30:00",
+      "stageId": 5,
+      "status": 3,
+      "statusLabel": "Published",
+      "submissionProgress": 0,
+      "urlAuthorWorkflow": "/index.php/thefemind/authorDashboard/submission/4",
+      "urlEditorialWorkflow": "/index.php/thefemind/workflow/index/4/5",
+      "urlPublished": "/index.php/thefemind/article/view/4",
+      "urlWorkflow": "/index.php/thefemind/workflow/index/4/5",
+      "publications": [
+        {
+          "id": 4,
+          "authorsString": "Selena Arunika",
+          "authorsStringShort": "Arunika",
+          "fullTitle": {
+            "en_US": "Hubungan Perceived Social Support dengan Psychological Well-Being pada Ibu Bekerja"
+          },
+          "locale": "en_US",
+          "pages": "47\u201358",
+          "status": 3,
+          "urlPublished": "/index.php/thefemind/article/view/4"
+        }
+      ],
+      "stages": [
+        {
+          "id": 1,
+          "label": "Submission",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Review",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ],
+          "statusId": 9,
+          "status": "Reviews completed"
+        },
+        {
+          "id": 4,
+          "label": "Copyediting",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Production",
+          "isActiveStage": true,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        }
+      ],
+      "reviewAssignments": []
+    },
+    {
+      "id": 5,
+      "contextId": 1,
+      "currentPublicationId": 5,
+      "dateLastActivity": "2026-11-25 11:30:00",
+      "dateSubmitted": "2026-11-20",
+      "lastModified": "2026-11-25 11:30:00",
+      "stageId": 5,
+      "status": 3,
+      "statusLabel": "Published",
+      "submissionProgress": 0,
+      "urlAuthorWorkflow": "/index.php/thefemind/authorDashboard/submission/5",
+      "urlEditorialWorkflow": "/index.php/thefemind/workflow/index/5/5",
+      "urlPublished": "/index.php/thefemind/article/view/5",
+      "urlWorkflow": "/index.php/thefemind/workflow/index/5/5",
+      "publications": [
+        {
+          "id": 5,
+          "authorsString": "Keisha Amara",
+          "authorsStringShort": "Amara",
+          "fullTitle": {
+            "en_US": "Gender Stereotypes and Self-Efficacy as Determinants of the Glass Ceiling Effect: A Study of Female Civil Servants in Central Java"
+          },
+          "locale": "en_US",
+          "pages": "59\u201364",
+          "status": 3,
+          "urlPublished": "/index.php/thefemind/article/view/5"
+        }
+      ],
+      "stages": [
+        {
+          "id": 1,
+          "label": "Submission",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Review",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ],
+          "statusId": 9,
+          "status": "Reviews completed"
+        },
+        {
+          "id": 4,
+          "label": "Copyediting",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Production",
+          "isActiveStage": true,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        }
+      ],
+      "reviewAssignments": []
+    },
+    {
+      "id": 6,
+      "contextId": 1,
+      "currentPublicationId": 6,
+      "dateLastActivity": "2026-11-25 11:30:00",
+      "dateSubmitted": "2026-11-20",
+      "lastModified": "2026-11-25 11:30:00",
+      "stageId": 5,
+      "status": 3,
+      "statusLabel": "Published",
+      "submissionProgress": 0,
+      "urlAuthorWorkflow": "/index.php/thefemind/authorDashboard/submission/6",
+      "urlEditorialWorkflow": "/index.php/thefemind/workflow/index/6/5",
+      "urlPublished": "/index.php/thefemind/article/view/6",
+      "urlWorkflow": "/index.php/thefemind/workflow/index/6/5",
+      "publications": [
+        {
+          "id": 6,
+          "authorsString": "Alya Maharani",
+          "authorsStringShort": "Maharani",
+          "fullTitle": {
+            "en_US": "Pengaruh Stereotype Gender terhadap Konsep Diri Perempuan"
+          },
+          "locale": "en_US",
+          "pages": "65\u201371",
+          "status": 3,
+          "urlPublished": "/index.php/thefemind/article/view/6"
+        }
+      ],
+      "stages": [
+        {
+          "id": 1,
+          "label": "Submission",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Review",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ],
+          "statusId": 9,
+          "status": "Reviews completed"
+        },
+        {
+          "id": 4,
+          "label": "Copyediting",
+          "isActiveStage": false,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Production",
+          "isActiveStage": true,
+          "queries": [],
+          "currentUserAssignedRoles": [
+            16
+          ]
+        }
+      ],
+      "reviewAssignments": []
+    }
+  ]
+}

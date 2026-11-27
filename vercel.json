@@ -2,6 +2,130 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/index.php/thefemind/oai",
+      "destination": "/oai/listrecords.xml"
+    },
+    {
+      "source": "/oai",
+      "destination": "/oai/listrecords.xml"
+    },
+    {
+      "source": "/index.php/thefemind/sitemap",
+      "destination": "/sitemap.xml"
+    },
+    {
+      "source": "/index.php/thefemind/announcement",
+      "destination": "/announcement.html"
+    },
+    {
+      "source": "/index.php/thefemind/issue/view/1",
+      "destination": "/issue/current.html"
+    },
+    {
+      "source": "/index.php/thefemind/article/view/1",
+      "destination": "/article/1.html"
+    },
+    {
+      "source": "/index.php/thefemind/article/view/1/2",
+      "destination": "/pdf/Galley_Artikel_1_Amalia_Barriers_for_Women_in_the_Workplace.pdf"
+    },
+    {
+      "source": "/index.php/thefemind/article/download/1/2",
+      "destination": "/pdf/Galley_Artikel_1_Amalia_Barriers_for_Women_in_the_Workplace.pdf"
+    },
+    {
+      "source": "/index.php/thefemind/article/view/2",
+      "destination": "/article/2.html"
+    },
+    {
+      "source": "/index.php/thefemind/article/view/2/3",
+      "destination": "/pdf/Galley_Artikel_2_Grace_Kekerasan_terhadap_Perempuan.pdf"
+    },
+    {
+      "source": "/index.php/thefemind/article/download/2/3",
+      "destination": "/pdf/Galley_Artikel_2_Grace_Kekerasan_terhadap_Perempuan.pdf"
+    },
+    {
+      "source": "/index.php/thefemind/article/view/3",
+      "destination": "/article/3.html"
+    },
+    {
+      "source": "/index.php/thefemind/article/view/3/4",
+      "destination": "/pdf/Galley_Artikel_3_Althea_Self-Acceptance_Body_Image.pdf"
+    },
+    {
+      "source": "/index.php/thefemind/article/download/3/4",
+      "destination": "/pdf/Galley_Artikel_3_Althea_Self-Acceptance_Body_Image.pdf"
+    },
+    {
+      "source": "/index.php/thefemind/article/view/4",
+      "destination": "/article/4.html"
+    },
+    {
+      "source": "/index.php/thefemind/article/view/4/6",
+      "destination": "/pdf/Galley_Artikel_4_Arunika_Perceived_Social_Support.pdf"
+    },
+    {
+      "source": "/index.php/thefemind/article/download/4/6",
+      "destination": "/pdf/Galley_Artikel_4_Arunika_Perceived_Social_Support.pdf"
+    },
+    {
+      "source": "/index.php/thefemind/article/view/5",
+      "destination": "/article/5.html"
+    },
+    {
+      "source": "/index.php/thefemind/article/view/5/7",
+      "destination": "/pdf/Galley_Artikel_5_Amara_Glass_Ceiling.pdf"
+    },
+    {
+      "source": "/index.php/thefemind/article/download/5/7",
+      "destination": "/pdf/Galley_Artikel_5_Amara_Glass_Ceiling.pdf"
+    },
+    {
+      "source": "/index.php/thefemind/article/view/6",
+      "destination": "/article/6.html"
+    },
+    {
+      "source": "/index.php/thefemind/article/view/6/8",
+      "destination": "/pdf/Galley_Artikel_6_Maharani_Stereotype_Gender_Konsep_Diri.pdf"
+    },
+    {
+      "source": "/index.php/thefemind/article/download/6/8",
+      "destination": "/pdf/Galley_Artikel_6_Maharani_Stereotype_Gender_Konsep_Diri.pdf"
+    },
+    {
+      "source": "/index.php/thefemind/FocusandScoupe",
+      "destination": "/static/FocusandScoupe.html"
+    },
+    {
+      "source": "/index.php/thefemind/Reviewers",
+      "destination": "/static/Reviewers.html"
+    },
+    {
+      "source": "/index.php/thefemind/PlagiarismPolicy",
+      "destination": "/static/PlagiarismPolicy.html"
+    },
+    {
+      "source": "/index.php/thefemind/PeerReview",
+      "destination": "/static/PeerReview.html"
+    },
+    {
+      "source": "/index.php/thefemind/PublicationEthics",
+      "destination": "/static/PublicationEthics.html"
+    },
+    {
+      "source": "/index.php/thefemind/ReviewerGuidline",
+      "destination": "/static/ReviewerGuidline.html"
+    },
+    {
+      "source": "/index.php/thefemind/PublicationFrequency",
+      "destination": "/static/PublicationFrequency.html"
+    },
+    {
+      "source": "/index.php/thefemind/AuthorAgreement",
+      "destination": "/static/AuthorAgreement.html"
+    },
+    {
       "source": "/",
       "destination": "/index.html"
     },

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/oai/oai2.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
+		http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+	<responseDate>2026-11-27T15:05:20Z</responseDate>
+	<request verb="Identify">http://localhost/thefemind_ojs/index.php/thefemind/oai</request>
+	<Identify>
+		<repositoryName>The Femind: Journal of Psychology of Women and Gender</repositoryName>
+		<baseURL>http://localhost/thefemind_ojs/index.php/thefemind/oai</baseURL>
+		<protocolVersion>2.0</protocolVersion>
+		<adminEmail>rayatania952@gmail.com</adminEmail>
+		<earliestDatestamp>2026-11-22T00:00:00Z</earliestDatestamp>
+		<deletedRecord>persistent</deletedRecord>
+		<granularity>YYYY-MM-DDThh:mm:ssZ</granularity>
+		<compression>gzip</compression>
+		<compression>deflate</compression>
+		<description>
+			<oai-identifier xmlns="http://www.openarchives.org/OAI/2.0/oai-identifier"
+				xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai-identifier
+					http://www.openarchives.org/OAI/2.0/oai-identifier.xsd">
+				<scheme>oai</scheme>
+				<repositoryIdentifier>thefemind.ojs</repositoryIdentifier>
+				<delimiter>:</delimiter>
+				<sampleIdentifier>oai:thefemind.ojs:article/1</sampleIdentifier>
+			</oai-identifier>
+		</description>
+	</Identify>
+</OAI-PMH>

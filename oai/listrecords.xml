@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/oai/oai2.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
+		http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+	<responseDate>2026-11-27T15:05:20Z</responseDate>
+	<request verb="ListRecords" metadataPrefix="oai_dc">http://localhost/thefemind_ojs/index.php/thefemind/oai</request>
+	<ListRecords>
+		<record>
+			<header>
+				<identifier>oai:thefemind.ojs:article/1</identifier>
+				<datestamp>2026-11-25T11:11:44Z</datestamp>
+				<setSpec>thefemind:ART</setSpec>
+			</header>
+			<metadata>
+				<oai_dc:dc
+					xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+					xmlns:dc="http://purl.org/dc/elements/1.1/"
+					xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/
+					http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+				<dc:title xml:lang="en-US">Barriers for women in the workplace: A social psychological perspective</dc:title>
+				<dc:creator>Amalia, Nira; Faculty of Psychology, Universitas Negeri Malang, Indonesia</dc:creator>
+				<dc:subject xml:lang="en-US">Gender</dc:subject>
+				<dc:subject xml:lang="en-US">Gender Norms</dc:subject>
+				<dc:subject xml:lang="en-US">Gender Stereotypes</dc:subject>
+				<dc:subject xml:lang="en-US">Organizational Gender Gaps</dc:subject>
+				<dc:subject xml:lang="en-US">Role Congruity Theory</dc:subject>
+				<dc:subject xml:lang="en-US">Social Role Theory</dc:subject>
+				<dc:subject xml:lang="en-US">Psychology of Women</dc:subject>
+				<dc:subject xml:lang="en-US">Organizational Psychology</dc:subject>
+				<dc:subject xml:lang="en-US">Gender Stereotypes</dc:subject>
+				<dc:description xml:lang="en-US">We present a social psychological perspective on the barriers that women face in the workplace. We begin by reviewing the prevailing theories of gender differences such as social role theory, role congruity theory, and prescriptive gender norms and stereotypes and then extrapolate from these social psychological mechanisms for gender differences in organizations to explain various barriers, including discrimination, prejudice, performance devaluation, backlash, and more. The genesis of many of these barriers thus result from the prescriptive, at times constrictive, social expectations that influence both the external social sanctions applied to women&#x27;s behavior as well as women&#x27;s individual preferences. We then review four domains in which women and men differ in their preferences and behavior in the workplace: leadership, decision-making, negotiation, and influence. Finally, we acknowledge how the concept of gender is continuing to evolve, discuss its implications for economic inequality, and pose questions that will update our understanding of women in the workplace in the future.</dc:description>
+				<dc:publisher xml:lang="en-US">Faculty of Psychology, Universitas Indonesia, Indonesia</dc:publisher>
+				<dc:contributor xml:lang="en-US">Faculty of Psychology, Universitas Negeri Malang (Academic Simulation Grant 2026); Lidya Amalia Rahmania (Editor)</dc:contributor>
+				<dc:date>2026-11-22</dc:date>
+				<dc:type>info:eu-repo/semantics/article</dc:type>
+				<dc:type>info:eu-repo/semantics/publishedVersion</dc:type>
+				<dc:type xml:lang="en-US">Peer-reviewed Article; Literature Review Article</dc:type>
+				<dc:format>application/pdf</dc:format>
+				<dc:identifier>http://localhost/thefemind_ojs/index.php/thefemind/article/view/1</dc:identifier>
+				<dc:identifier>10.0000/thefemind.v1i1.1</dc:identifier>
+				<dc:source xml:lang="en-US">The Femind: Journal of Psychology of Women and Gender; Vol. 1 No. 1 (2026): November 2026; 4-23</dc:source>
+				<dc:source>2337-4845</dc:source>
+				<dc:source>2620-7486</dc:source>
+				<dc:language>en</dc:language>
+				<dc:relation>http://localhost/thefemind_ojs/index.php/thefemind/article/view/1/2</dc:relation>
+				<dc:coverage xml:lang="en-US">United States &amp; Global Organizations; Labor Force Data 1979–2022</dc:coverage>
+				<dc:rights xml:lang="en-US">Copyright (c) 2026 Nira Amalia (Author retains 100% copyright)</dc:rights>
+				<dc:rights xml:lang="en-US">https://creativecommons.org/licenses/by/4.0</dc:rights>
+				</oai_dc:dc>
+			</metadata>
+		</record>
+		<record>
+			<header>
+				<identifier>oai:thefemind.ojs:article/2</identifier>
+				<datestamp>2026-11-25T11:16:13Z</datestamp>
+				<setSpec>thefemind:ART</setSpec>
+			</header>
+			<metadata>
+				<oai_dc:dc
+					xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+					xmlns:dc="http://purl.org/dc/elements/1.1/"
+					xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/
+					http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+				<dc:title xml:lang="en-US">Kekerasan terhadap Perempuan: Tantangan dan Solusi Psikologis</dc:title>
+				<dc:creator>Grace, Isabella; Program Studi Psikologi, Universitas Islam Negeri Sunan Kalijaga Yogyakarta, Indonesia</dc:creator>
+				<dc:subject xml:lang="en-US">Violence Against Women</dc:subject>
+				<dc:subject xml:lang="en-US">Psychological Intervention</dc:subject>
+				<dc:subject xml:lang="en-US">Recovery Strategy</dc:subject>
+				<dc:subject xml:lang="en-US">Cognitive Behavioral Therapy</dc:subject>
+				<dc:subject xml:lang="en-US">Trauma Recovery</dc:subject>
+				<dc:subject xml:lang="en-US">Clinical Psychology</dc:subject>
+				<dc:subject xml:lang="en-US">Psychology of Women and Gender</dc:subject>
+				<dc:subject xml:lang="en-US">Social Work</dc:subject>
+				<dc:description xml:lang="en-US">Violence against women is a complex global issue involving human rights violations and gender inequality. In Indonesia, recorded cases of violence against women reached 23,529 in 2024, covering physical, psychological, sexual, and economic violence. However, many cases go unreported because of social stigma, cultural pressure, and threats from perpetrators. This study aims to explore the psychological challenges faced by victims of violence and the recovery strategies that can be applied. A qualitative approach with a literature review method was used to analyse data from relevant sources published in the last ten years. The research process consisted of data collection, analysis, and synthesis of findings, focusing on psychological, social, and legal interventions. The findings reveal significant physical, psychological, and economic impacts of violence, including mental health disorders such as PTSD, depression, and anxiety. The proposed interventions include psychological therapies such as Cognitive Behavioral Therapy (CBT), humanistic therapy, and the psychosocial readiness model. In addition, preventive measures such as gender equality education, fair law enforcement, and the provision of counselling services are the main recommendations. This study contributes to the development of more effective policies for preventing and handling violence against women, with the hope of creating a safe environment that supports victims&#x27; recovery.</dc:description>
+				<dc:publisher xml:lang="en-US">Faculty of Psychology, Universitas Indonesia, Indonesia</dc:publisher>
+				<dc:contributor xml:lang="en-US">Program Studi Psikologi, UIN Sunan Kalijaga Yogyakarta; Lidya Amalia Rahmania (Editor)</dc:contributor>
+				<dc:date>2026-11-25</dc:date>
+				<dc:type>info:eu-repo/semantics/article</dc:type>
+				<dc:type>info:eu-repo/semantics/publishedVersion</dc:type>
+				<dc:type xml:lang="en-US">Peer-reviewed Article; Original Research Article</dc:type>
+				<dc:format>application/pdf</dc:format>
+				<dc:identifier>http://localhost/thefemind_ojs/index.php/thefemind/article/view/2</dc:identifier>
+				<dc:identifier>10.0000/thefemind.v1i1.2</dc:identifier>
+				<dc:source xml:lang="en-US">The Femind: Journal of Psychology of Women and Gender; Vol. 1 No. 1 (2026): November 2026; 21-36</dc:source>
+				<dc:source>2337-4845</dc:source>
+				<dc:source>2620-7486</dc:source>
+				<dc:language>id</dc:language>
+				<dc:relation>http://localhost/thefemind_ojs/index.php/thefemind/article/view/2/3</dc:relation>
+				<dc:coverage xml:lang="en-US">Indonesia; Literatur Klinis dan Komnas Perempuan 10 Tahun Terakhir (2015–2025)</dc:coverage>
+				<dc:rights xml:lang="en-US">Copyright (c) 2026 Isabella Grace (Author retains 100% copyright)</dc:rights>
+				<dc:rights xml:lang="en-US">https://creativecommons.org/licenses/by/4.0</dc:rights>
+				</oai_dc:dc>
+			</metadata>
+		</record>
+		<record>
+			<header>
+				<identifier>oai:thefemind.ojs:article/3</identifier>
+				<datestamp>2026-11-25T11:28:09Z</datestamp>
+				<setSpec>thefemind:ART</setSpec>
+			</header>
+			<metadata>
+				<oai_dc:dc
+					xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+					xmlns:dc="http://purl.org/dc/elements/1.1/"
+					xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/
+					http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+				<dc:title xml:lang="en-US">Keterkaitan Self-Acceptance dan Body Image pada Perempuan yang Telah Melahirkan</dc:title>
+				<dc:creator>Althea, Jasmine; Program Studi Psikologi, Universitas Dhyana Pura, Bali, Indonesia</dc:creator>
+				<dc:subject xml:lang="en-US">Body Image</dc:subject>
+				<dc:subject xml:lang="en-US">Self-Acceptance</dc:subject>
+				<dc:subject xml:lang="en-US">Postpartum Women</dc:subject>
+				<dc:subject xml:lang="en-US">Maternal Well-Being</dc:subject>
+				<dc:subject xml:lang="en-US">Developmental Psychology</dc:subject>
+				<dc:subject xml:lang="en-US">Women&#x27;s Health Psychology</dc:subject>
+				<dc:subject xml:lang="en-US">Maternal Psychology</dc:subject>
+				<dc:description xml:lang="en-US">The process of giving birth gives rise to feelings of happiness, but often there are feelings of body dissatisfaction and an inability to accept oneself. Previous studies examined body image and self-acceptance but with different subjects and different variable positions. This research aims to determine the relationship between self-acceptance and body image in women who have given birth. The method used is quantitative correlational. The sample was 389 women aged 22–40 years who had given birth to children aged 0–36 months. The sampling technique is purposive sampling. Research data was collected through the Self-Acceptance Scale and Body Image Scale. Research data was analyzed using Spearman&#x27;s rho correlation test IBM SPSS 26.0 for Windows program. The results show that self-acceptance has a significant, strong, and positive relationship (p &lt; .001; r = .659) with body image. Meaning, the higher the self-acceptance, the higher the body image. On the other hand, the lower the self-acceptance, the lower the body image. The results of this research contribute to psychological science, especially regarding the relationship between self-acceptance and body image in women who have given birth. The results of the research also open up a new perspective in women who have given birth that self-acceptance after giving birth will help create a positive body image.</dc:description>
+				<dc:publisher xml:lang="en-US">Faculty of Psychology, Universitas Indonesia, Indonesia</dc:publisher>
+				<dc:contributor xml:lang="en-US">Universitas Dhyana Pura, Bali, Indonesia; Lidya Amalia Rahmania (Editor)</dc:contributor>
+				<dc:date>2026-11-25</dc:date>
+				<dc:type>info:eu-repo/semantics/article</dc:type>
+				<dc:type>info:eu-repo/semantics/publishedVersion</dc:type>
+				<dc:type xml:lang="en-US">Peer-reviewed Article; Original Research Article</dc:type>
+				<dc:format>application/pdf</dc:format>
+				<dc:identifier>http://localhost/thefemind_ojs/index.php/thefemind/article/view/3</dc:identifier>
+				<dc:identifier>10.0000/thefemind.v1i1.3</dc:identifier>
+				<dc:source xml:lang="en-US">The Femind: Journal of Psychology of Women and Gender; Vol. 1 No. 1 (2026): November 2026; 37-46</dc:source>
+				<dc:source>2337-4845</dc:source>
+				<dc:source>2620-7486</dc:source>
+				<dc:language>id</dc:language>
+				<dc:relation>http://localhost/thefemind_ojs/index.php/thefemind/article/view/3/4</dc:relation>
+				<dc:coverage xml:lang="en-US">Bali, Indonesia (Denpasar, Badung, Gianyar, Tabanan, Negara; N = 389)</dc:coverage>
+				<dc:rights xml:lang="en-US">Copyright (c) 2026 Jasmine Althea (Author retains 100% copyright)</dc:rights>
+				<dc:rights xml:lang="en-US">https://creativecommons.org/licenses/by/4.0</dc:rights>
+				</oai_dc:dc>
+			</metadata>
+		</record>
+		<record>
+			<header>
+				<identifier>oai:thefemind.ojs:article/4</identifier>
+				<datestamp>2026-11-25T11:31:03Z</datestamp>
+				<setSpec>thefemind:ART</setSpec>
+			</header>
+			<metadata>
+				<oai_dc:dc
+					xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+					xmlns:dc="http://purl.org/dc/elements/1.1/"
+					xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/
+					http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+				<dc:title xml:lang="en-US">Hubungan Perceived Social Support dengan Psychological Well-Being pada Ibu Bekerja</dc:title>
+				<dc:creator>Arunika, Selena; Fakultas Psikologi, Universitas Padjadjaran, Bandung, Indonesia</dc:creator>
+				<dc:subject xml:lang="en-US">Perceived Social Support</dc:subject>
+				<dc:subject xml:lang="en-US">Psychological Well-Being</dc:subject>
+				<dc:subject xml:lang="en-US">Working Mothers</dc:subject>
+				<dc:subject xml:lang="en-US">Work-Family Balance</dc:subject>
+				<dc:subject xml:lang="en-US">Social Psychology</dc:subject>
+				<dc:subject xml:lang="en-US">Family and Community Psychology</dc:subject>
+				<dc:subject xml:lang="en-US">Occupational Well-Being</dc:subject>
+				<dc:description xml:lang="en-US">Working mothers in Indonesia are expected to balance their professional duties while consistently fulfilling their domestic obligations. Hence, their psychological well-being is crucial to maintaining the sustainability of both roles. Although support from family and the workplace are considered influential to working mother&#x27;s psychological well-being, there is limited research examining the relationship between the two. This study aims to investigate the relationship between perceived social support and psychological well-being among working mothers in Indonesia. This research used a quantitative non-experimental method and a correlational study design. A sample of 617 working mothers in Indonesia was taken using a purposive sampling technique. The instruments used involved the Psychological Well-being (PWB) scale by Ryff and the Social Provision Scales (SPS) by Cutrona and Russell. The results of the study indicate that the majority of respondents have high levels of psychological well-being and perceived social support. Spearman correlation tests confirm a strong and significant positive relationship between perceived social support and the psychological well-being of working mothers (r = .654, p &lt; .01). These findings highlight the importance of perceived social support in enhancing the psychological well-being of working mothers.</dc:description>
+				<dc:publisher xml:lang="en-US">Faculty of Psychology, Universitas Indonesia, Indonesia</dc:publisher>
+				<dc:contributor xml:lang="en-US">Fakultas Psikologi, Universitas Padjadjaran, Indonesia; Lidya Amalia Rahmania (Editor)</dc:contributor>
+				<dc:date>2026-11-25</dc:date>
+				<dc:type>info:eu-repo/semantics/article</dc:type>
+				<dc:type>info:eu-repo/semantics/publishedVersion</dc:type>
+				<dc:type xml:lang="en-US">Peer-reviewed Article; Original Research Article</dc:type>
+				<dc:format>application/pdf</dc:format>
+				<dc:identifier>http://localhost/thefemind_ojs/index.php/thefemind/article/view/4</dc:identifier>
+				<dc:identifier>10.0000/thefemind.v1i1.4</dc:identifier>
+				<dc:source xml:lang="en-US">The Femind: Journal of Psychology of Women and Gender; Vol. 1 No. 1 (2026): November 2026; 47-58</dc:source>
+				<dc:source>2337-4845</dc:source>
+				<dc:source>2620-7486</dc:source>
+				<dc:language>id</dc:language>
+				<dc:relation>http://localhost/thefemind_ojs/index.php/thefemind/article/view/4/6</dc:relation>
+				<dc:coverage xml:lang="en-US">Indonesia (Ibu Bekerja Sektor Formal &amp; Informal; Survei Daring N = 617)</dc:coverage>
+				<dc:rights xml:lang="en-US">Copyright (c) 2026 Selena Arunika (Author retains 100% copyright)</dc:rights>
+				<dc:rights xml:lang="en-US">https://creativecommons.org/licenses/by/4.0</dc:rights>
+				</oai_dc:dc>
+			</metadata>
+		</record>
+		<record>
+			<header>
+				<identifier>oai:thefemind.ojs:article/5</identifier>
+				<datestamp>2026-11-25T11:32:56Z</datestamp>
+				<setSpec>thefemind:ART</setSpec>
+			</header>
+			<metadata>
+				<oai_dc:dc
+					xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+					xmlns:dc="http://purl.org/dc/elements/1.1/"
+					xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/
+					http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+				<dc:title xml:lang="en-US">Gender Stereotypes and Self-Efficacy as Determinants of the Glass Ceiling Effect: A Study of Female Civil Servants in Central Java</dc:title>
+				<dc:creator>Amara, Keisha; Faculty of Psychology, Universitas Sebelas Maret, Surakarta, Indonesia</dc:creator>
+				<dc:subject xml:lang="en-US">Glass Ceiling</dc:subject>
+				<dc:subject xml:lang="en-US">Gender Stereotypes</dc:subject>
+				<dc:subject xml:lang="en-US">Self-Efficacy</dc:subject>
+				<dc:subject xml:lang="en-US">Female Civil Servants</dc:subject>
+				<dc:subject xml:lang="en-US">Industrial and Organizational Psychology</dc:subject>
+				<dc:subject xml:lang="en-US">Gender Studies</dc:subject>
+				<dc:subject xml:lang="en-US">Women in Leadership</dc:subject>
+				<dc:description xml:lang="en-US">Glass ceiling refers to the obstruction of opportunities for female employees to get promoted to higher positions, despite being qualified and having achievements, due to gender discrimination. This study aimed to identify the relationship between gender stereotypes and self-efficacy with the glass ceiling phenomenon experienced by female civil servants in Central Java. Sixty female civil servants were involved as samples. This study used three instruments: glass ceiling scale (α = 0.855), gender stereotypes scale (α = 0.933), and self-efficacy scale (α = 0.879). The data was processed using linear regression analysis. The findings revealed that there was a strong correlation (r = 0.803) between gender stereotypes (β1 = 0.377) and self-efficacy (β2 = -0.431) with the glass ceiling phenomenon experienced by female civil servants in Central Java.</dc:description>
+				<dc:publisher xml:lang="en-US">Faculty of Psychology, Universitas Indonesia, Indonesia</dc:publisher>
+				<dc:contributor xml:lang="en-US">Faculty of Psychology, Universitas Sebelas Maret, Indonesia; Lidya Amalia Rahmania (Editor)</dc:contributor>
+				<dc:date>2026-11-25</dc:date>
+				<dc:type>info:eu-repo/semantics/article</dc:type>
+				<dc:type>info:eu-repo/semantics/publishedVersion</dc:type>
+				<dc:type xml:lang="en-US">Peer-reviewed Article; Original Research Article</dc:type>
+				<dc:format>application/pdf</dc:format>
+				<dc:identifier>http://localhost/thefemind_ojs/index.php/thefemind/article/view/5</dc:identifier>
+				<dc:identifier>10.0000/thefemind.v1i1.5</dc:identifier>
+				<dc:source xml:lang="en-US">The Femind: Journal of Psychology of Women and Gender; Vol. 1 No. 1 (2026): November 2026; 59-64</dc:source>
+				<dc:source>2337-4845</dc:source>
+				<dc:source>2620-7486</dc:source>
+				<dc:language>en</dc:language>
+				<dc:relation>http://localhost/thefemind_ojs/index.php/thefemind/article/view/5/7</dc:relation>
+				<dc:coverage xml:lang="en-US">Bappeda Provinsi Jawa Tengah, Indonesia (N = 60 Female Civil Servants)</dc:coverage>
+				<dc:rights xml:lang="en-US">Copyright (c) 2026 Keisha Amara (Author retains 100% copyright)</dc:rights>
+				<dc:rights xml:lang="en-US">https://creativecommons.org/licenses/by/4.0</dc:rights>
+				</oai_dc:dc>
+			</metadata>
+		</record>
+		<record>
+			<header>
+				<identifier>oai:thefemind.ojs:article/6</identifier>
+				<datestamp>2026-11-25T11:34:31Z</datestamp>
+				<setSpec>thefemind:ART</setSpec>
+			</header>
+			<metadata>
+				<oai_dc:dc
+					xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+					xmlns:dc="http://purl.org/dc/elements/1.1/"
+					xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/
+					http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+				<dc:title xml:lang="en-US">Pengaruh Stereotype Gender terhadap Konsep Diri Perempuan</dc:title>
+				<dc:creator>Maharani, Alya; Fakultas Psikologi, Universitas Negeri Malang, Indonesia</dc:creator>
+				<dc:subject xml:lang="en-US">Gender Stereotypes</dc:subject>
+				<dc:subject xml:lang="en-US">Self-Concept</dc:subject>
+				<dc:subject xml:lang="en-US">Psychology of Women</dc:subject>
+				<dc:subject xml:lang="en-US">Patriarchal Culture</dc:subject>
+				<dc:subject xml:lang="en-US">Social Psychology</dc:subject>
+				<dc:subject xml:lang="en-US">Gender and Cultural Psychology</dc:subject>
+				<dc:subject xml:lang="en-US">Self-Concept</dc:subject>
+				<dc:description xml:lang="en-US">Stereotypes about women&#x27;s lower self-concept than men not only found in everyday speaking, but is also supported by the results of research and scientific studies. Some stereotypes that have rooted and considered as absolutely truth in the society like women not independent, timid, indecisive, not suitable to be a leader, and irrational. These kinds of stereotypes cause some impacts on women perceptions themselves. Actually this is a form of self-concept that inadvertently learned and eventually internalized in women. In other words, a stereotype has been shackled feelings, thoughts and perspectives of women against themselves which affects the low self-esteem.</dc:description>
+				<dc:publisher xml:lang="en-US">Faculty of Psychology, Universitas Indonesia, Indonesia</dc:publisher>
+				<dc:contributor xml:lang="en-US">Fakultas Psikologi, Universitas Negeri Malang, Indonesia; Lidya Amalia Rahmania (Editor)</dc:contributor>
+				<dc:date>2026-11-25</dc:date>
+				<dc:type>info:eu-repo/semantics/article</dc:type>
+				<dc:type>info:eu-repo/semantics/publishedVersion</dc:type>
+				<dc:type xml:lang="en-US">Peer-reviewed Article; Conceptual and Theoretical Article</dc:type>
+				<dc:format>application/pdf</dc:format>
+				<dc:identifier>http://localhost/thefemind_ojs/index.php/thefemind/article/view/6</dc:identifier>
+				<dc:identifier>10.0000/thefemind.v1i1.6</dc:identifier>
+				<dc:source xml:lang="en-US">The Femind: Journal of Psychology of Women and Gender; Vol. 1 No. 1 (2026): November 2026; 65-71</dc:source>
+				<dc:source>2337-4845</dc:source>
+				<dc:source>2620-7486</dc:source>
+				<dc:language>id</dc:language>
+				<dc:relation>http://localhost/thefemind_ojs/index.php/thefemind/article/view/6/8</dc:relation>
+				<dc:coverage xml:lang="en-US">Indonesia (Kajian Psikologi Sosial &amp; Budaya Patriarki)</dc:coverage>
+				<dc:rights xml:lang="en-US">Copyright (c) 2026 Alya Maharani (Author retains 100% copyright)</dc:rights>
+				<dc:rights xml:lang="en-US">https://creativecommons.org/licenses/by/4.0</dc:rights>
+				</oai_dc:dc>
+			</metadata>
+		</record>
+	</ListRecords>
+</OAI-PMH>

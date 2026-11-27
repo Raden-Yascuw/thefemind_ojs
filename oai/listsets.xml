@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/oai/oai2.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
+		http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+	<responseDate>2026-11-27T15:05:20Z</responseDate>
+	<request verb="ListSets">http://localhost/thefemind_ojs/index.php/thefemind/oai</request>
+	<ListSets>
+		<set>
+			<setSpec>thefemind</setSpec>
+			<setName>The Femind: Journal of Psychology of Women and Gender</setName>
+		</set>
+		<set>
+			<setSpec>thefemind:ART</setSpec>
+			<setName>Articles</setName>
+		</set>
+	</ListSets>
+</OAI-PMH>
